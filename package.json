@@ -10,7 +10,7 @@
   "license": "MIT",
   "dependencies": {
     "compare-lists": "^1.0.9",
-    "yaml": "^1.7.2"
+    "yaml": "^1.10.3"
   },
   "devDependencies": {}
 }
